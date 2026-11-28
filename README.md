@@ -18,7 +18,7 @@ A multi-tenant SaaS customer support and ticket management platform.
 
 The target stack includes technologies that may not yet be integrated.
 
-## Development Roadmap
+## Upcoming Features
 
 - [ ] Complete backend functionality and tenant isolation
 - [ ] Build the frontend interface
